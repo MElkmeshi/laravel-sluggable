@@ -1,0 +1,11 @@
+{
+  "ports": "cviebrock/eloquent-sluggable",
+  "parity": "partial",
+  "missing": [
+    "slugging and slugged events (cancelling slugging)",
+    "Slugging on the saved event (sluggableEvent() returning SAVED)",
+    "Re-slugging copies made with replicate()",
+    "Soft deletes and includeTrashed",
+    "Slug sources from a relation's attribute (e.g. author.name)"
+  ]
+}
